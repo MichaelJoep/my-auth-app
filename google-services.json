@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "709237123756",
+    "project_id": "my-auth-app-12510",
+    "storage_bucket": "my-auth-app-12510.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:709237123756:android:8fc6e110f00bf1d99c8d09",
+        "android_client_info": {
+          "package_name": "com.michaelj.mjauth"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBFNapPBWQd9j3jtdV-LVlTPxt1jh9B1ik"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
