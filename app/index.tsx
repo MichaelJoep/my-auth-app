@@ -1,15 +1,5 @@
-import { Text, View } from "react-native";
+import { Redirect } from "expo-router";
 
 export default function Index() {
-  return (
-    <View
-      style={{
-        flex: 1,
-        justifyContent: "center",
-        alignItems: "center",
-      }}
-    >
-      <Text style={{fontSize: 20, fontWeight: "bold", fontStyle: "italic", alignItems: "center"}}>This is the beginning of the min screen</Text>
-    </View>
-  );
+  return <Redirect href="/splash" />;
 }
