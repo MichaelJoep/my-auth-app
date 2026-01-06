@@ -67,7 +67,7 @@ export default function SignupScreen() {
       keyboardShouldPersistTaps="handled"
       >
       <View style={authStyles.container}>
-        {/* PLUS LOGO ICON */}
+        {/* ICON */}
         <MaterialIcons
           name="verified-user"
           size={72}
@@ -77,10 +77,10 @@ export default function SignupScreen() {
         <Text style={authStyles.title}>Sign Up For Free.</Text>
         <Text style={authStyles.subtitle}>Join us for less than 1 minute with no cost.</Text>
 
-        <FormInput icon="person-outline" label="Full Name" placeholder="Full Name" value={fullName} onChangeText={(text) => {setFullName(text); clearError(fullName);}} error={errors.fullName}/>
-        <FormInput icon="email" label="Email Address" placeholder='Email Address' value={email} onChangeText={(text) => {setEmail(text); clearError(email)}} error={errors.email}/>
-        <FormInput icon="lock-outline" label="Password" secureTextEntry placeholder='Enter Password' value={password} onChangeText={(text) =>{setPassword(text); clearError(password)}} error={errors.password}/>
-        <FormInput icon="lock-outline" label="Password Confirmation" secureTextEntry placeholder='Enter Confirm Password' value={confirm} onChangeText={(text) => {setConfirm(text); clearError(confirm)}} error={errors.confirm}/>
+        <FormInput icon="person-outline" label="Full Name" placeholder="Full Name" value={fullName} onChangeText={(text) => {setFullName(text); clearError("fullName");}} error={errors.fullName}/>
+        <FormInput icon="email" label="Email Address" placeholder='Email Address' value={email} onChangeText={(text) => {setEmail(text); clearError("email")}} error={errors.email}/>
+        <FormInput icon="lock-outline" label="Password" secureTextEntry placeholder='Enter Password' value={password} onChangeText={(text) =>{setPassword(text); clearError("password")}} error={errors.password}/>
+        <FormInput icon="lock-outline" label="Password Confirmation" secureTextEntry placeholder='Enter Confirm Password' value={confirm} onChangeText={(text) => {setConfirm(text); clearError("confirm")}} error={errors.confirm}/>
 
         <PrimaryButton title="Sign Up" onPress={handleSignup} />
          <Text style={authStyles.footerText}>
